@@ -9,3 +9,7 @@
 .a-right {
   flex: 1;
 }
+.a-card {
+  width: 60%;
+  height: 70vh;
+}
