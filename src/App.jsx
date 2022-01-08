@@ -1,7 +1,8 @@
 import Intro from "./Components/introduction/Intro";
+import About from "./Components/about/About";
 
 const App = () => {
-  return <div><Intro/></div>;     
+  return <div><Intro/><About/></div>;     
 };
 
 export default App;
