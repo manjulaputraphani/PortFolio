@@ -3,90 +3,84 @@ import me from "./img/me.jpg";
 const experience = [
   {
     initials: "CW",
-    title: "Senior Software Engineer",
-    company: "CoffeeWeb.com",
-    location: "Bengaluru, India · On-site",
+    title: "Senior Software Developer",
+    company: "CoffeeWeb",
+    location: "Bengaluru, India",
     dates: "Dec 2024 — Present",
     points: [
-      "Led the migration of a monolith to independently deployable microservices behind an Ocelot API Gateway, applying Clean Architecture and CQRS — cutting p95 response time by 30% by moving report generation off the request path.",
-      "Built the live ICE exchange market-data pipeline — Event Hubs ingestion, normalisation on a dedicated VM worker, and real-time prices streamed to customers via Firebase Realtime Database and Firestore with FCM alerts — sustaining 99.9% availability.",
-      "Designed hot/cold storage for Coffee Reports (live AWS RDS with daily auto-purge, history archived to S3), then cut monthly report load times 40% with Redis and improved SQL Server/PostgreSQL performance 25% through index redesign and Dapper.",
+      "Led the migration of CoffeeWeb's monolith to independently deployable microservices behind an Ocelot API Gateway, applying Clean Architecture and CQRS — cutting p95 response time 30% by moving report generation off the request path.",
+      "Built the live ICE exchange market-data pipeline — Event Hubs ingestion, normalisation on a dedicated VM worker, and real-time prices streamed to customers via Firebase Realtime Database and Firestore with FCM push alerts — sustaining 99.9% availability.",
+      "Designed hot/cold storage for Coffee Reports (live data in AWS RDS with daily auto-purge, history archived to S3 over TLS), then cut monthly report load times 40% with Redis and improved SQL Server/PostgreSQL performance 25% through index redesign and Dapper.",
       "Hardened the platform with JWT authentication, RBAC for User/Admin roles, Azure Key Vault for secrets and scoped CORS policies — removing hardcoded credentials from the codebase.",
-      "Led architecture and code-review standards for a team of 10 engineers (4 junior, 6 mid-level), and rebuilt Azure DevOps CI/CD into multi-stage pipelines with automated test gates — doubling release frequency.",
+      "Built a MongoDB-backed live leaderboard for the platform's trading-game module.",
+      "Lead architecture and code-review standards for a team of 10 engineers (4 junior, 6 mid-level), and re-engineered Azure DevOps CI/CD into multi-stage pipelines with automated test gates — doubling release frequency.",
     ],
     tags: ["ASP.NET Core", "Azure", "Event Hubs", "Redis", "SQL Server", "PostgreSQL", "AWS", "Firebase", "MongoDB"],
   },
   {
     initials: "RS",
-    title: "Software Engineer",
-    company: "Relyon Softech Ltd.",
-    location: "Bengaluru, India · On-site",
+    title: "Software Developer",
+    company: "RelyonSoft",
+    location: "Bengaluru, India",
     dates: "Oct 2021 — Oct 2024",
     points: [
-      "Developed RESTful APIs for GST, TDS and payroll systems handling large-scale financial and compliance workflows.",
-      "Designed efficient database schemas and improved performance by optimising queries and data structures using EF Core and Dapper, reducing resource utilisation.",
-      "Built scalable backend services with high data accuracy for financial processing, and worked cross-functionally to integrate cloud-based solutions into existing systems.",
+      "Built GST compliance modules (GSTR-1, GSTR-2, GSTR-9) in ASP.NET Core and PostgreSQL, filing statutory returns for enterprise clients with zero rejections.",
+      "Developed the TDS calculation engine for salary tax deduction, keeping calculations correct across successive Finance Act revisions.",
+      "Designed the HRMS leave management module — leave types, accrual, balances and approval tracking — used across client payroll operations.",
+      "Improved PostgreSQL performance through index design, query tuning and PL/pgSQL functions, splitting data access between EF Core and Dapper for high-volume filing queries.",
     ],
-    tags: ["C# / .NET", "REST APIs", "EF Core", "Dapper", "SQL Server"],
+    tags: ["ASP.NET Core", "PostgreSQL", "EF Core", "Dapper", "PL/pgSQL"],
+  },
+  {
+    initials: "KL",
+    title: "Software Engineer Intern",
+    company: "Krish Labs",
+    location: "India",
+    dates: "2021 · 6 months",
+    points: ["Six-month software engineering internship."],
+    tags: [],
   },
 ];
 
-const projects = [
+const education = [
   {
-    index: "01",
-    title: "SDHHE — Billing & Accounting",
-    year: "2026",
-    description:
-      "A shop-management platform for a coffee business: GST billing, batch/FIFO stock costing, credit ledger, expenses, reports and a real-time team chat. Live as a web app and an Android app.",
-    tags: ["TypeScript", "React", "Cloudflare Workers", "PostgreSQL", "Expo"],
-    link: "https://github.com/manjulaputraphani/SDHHE",
+    title: "B.Tech — Computer Science & Engineering",
+    school: "BITIT Institute of Technology",
+    year: "2020",
   },
   {
-    index: "02",
-    title: "Green Coffee Pricing Calculator",
-    year: "2026",
-    description:
-      "A quoting tool that turns purchase, transport, handling, weight-loss and credit costs into a selling price per grade. One shared pricing engine runs on the web app and the offline-first mobile app.",
-    tags: ["TypeScript", "Pricing logic", "React Native"],
-    link: null,
-  },
-  {
-    index: "03",
-    title: "This portfolio",
-    year: "2026",
-    description:
-      "A small, fast single-page site — React with no UI framework, hand-written responsive CSS, and a Cloudflare Pages deploy.",
-    tags: ["React", "CSS", "Cloudflare Pages"],
-    link: "https://github.com/manjulaputraphani/PortFolio",
+    title: "Cyber Security Specialist",
+    school: "DIAT — certified 6-month program",
+    year: "2020 – 21",
   },
 ];
 
 const skills = [
   {
     number: "01",
-    title: "Backend & APIs",
-    items: ["C# / ASP.NET Core", "REST API design", "Dapper", "EF Core"],
+    title: "Backend & architecture",
+    items: ["C# / ASP.NET Core", "REST API design", "Microservices", "CQRS", "Ocelot gateway"],
   },
   {
     number: "02",
     title: "Data & performance",
-    items: ["SQL Server", "PostgreSQL", "Redis", "MongoDB"],
+    items: ["SQL Server", "PostgreSQL", "MySQL", "MongoDB", "Redis"],
   },
   {
     number: "03",
     title: "Cloud & real-time",
-    items: ["Azure Functions", "Event Hubs", "AWS (RDS, S3)", "Firebase"],
+    items: ["AWS (EC2, S3, RDS)", "Azure (Functions, Event Hubs)", "Firebase", "Docker"],
   },
   {
     number: "04",
-    title: "Architecture & delivery",
-    items: ["Microservices & CQRS", "Azure DevOps CI/CD", "JWT / RBAC", "Code review & mentoring"],
+    title: "Delivery & security",
+    items: ["Azure DevOps CI/CD", "xUnit & k6", "OpenTelemetry", "JWT / RBAC"],
   },
 ];
 
-const roles = ["Senior Software Engineer", "Real-time Systems", "UI/UX", "Entrepreneur"];
+const roles = ["Backend Engineer", "Microservices", "Real-time Systems", "Cyber Security"];
 
-const tools = ["C# / .NET", "Azure", "SQL Server", "PostgreSQL", "Redis", "AWS", "Firebase"];
+const tools = ["C# / .NET", "Azure", "AWS", "SQL Server", "PostgreSQL", "Redis", "Firebase"];
 
 function App() {
   const year = new Date().getFullYear();
@@ -105,18 +99,18 @@ function App() {
             </span>
             <span className="brand-text">
               Phani Kumar
-              <small>Senior Software Engineer</small>
+              <small>Backend engineer</small>
             </span>
           </a>
 
           <nav className="nav-links" aria-label="Primary">
             <a href="#about">About</a>
             <a href="#experience">Experience</a>
-            <a href="#work">Work</a>
+            <a href="#education">Education</a>
             <a href="#contact">Contact</a>
           </nav>
 
-          <a className="nav-cta" href="https://github.com/manjulaputraphani" target="_blank" rel="noreferrer">
+          <a className="nav-cta" href="https://github.com/phanicoffeeweb47" target="_blank" rel="noreferrer">
             GitHub <span aria-hidden="true">↗</span>
           </a>
         </div>
@@ -138,8 +132,8 @@ function App() {
               </h1>
 
               <p className="hero-lead">
-                Senior software engineer building real-time, event-driven systems — and the
-                occasional product of my own.
+                Backend engineer with 5 years building ASP.NET Core microservices — real-time market
+                data, taxation and payroll platforms.
               </p>
 
               <ul className="roles" aria-label="Roles">
@@ -152,14 +146,14 @@ function App() {
                 <a className="btn btn-primary" href="#experience">
                   See my experience
                 </a>
-                <a className="btn btn-ghost" href="mailto:manjulaputra@gmail.com">
+                <a className="btn btn-ghost" href="mailto:blvphani@gmail.com">
                   Get in touch
                 </a>
               </div>
 
               <p className="hero-note">
-                Senior Software Engineer at <strong>CoffeeWeb.com</strong> · building{" "}
-                <strong>SDHHE</strong> on the side.
+                Senior Software Developer at <strong>CoffeeWeb</strong> · leading architecture for a
+                10-engineer team.
               </p>
             </div>
 
@@ -191,25 +185,25 @@ function App() {
                 <h2>Backend depth, product mindset.</h2>
               </div>
               <p>
-                Five years of backend engineering across financial compliance and real-time market
-                data — with the product sense to care how it feels to use.
+                Five years of backend engineering across real-time commodity trading, taxation and
+                payroll — with the discipline that financial systems demand.
               </p>
             </div>
 
             <div className="about-grid">
               <div className="about-text">
                 <p>
-                  I&apos;m Phani Kumar, a senior software engineer in Bengaluru with 5+ years
-                  building systems that have to be correct and fast. At{" "}
-                  <strong>CoffeeWeb.com</strong> I work on real-time market data and reporting for a
-                  global coffee trading platform — event-driven services, Redis, SQL Server and
-                  PostgreSQL, and the pipelines that keep live prices flowing.
+                  I&apos;m B Phani Kumar, a backend engineer in Bengaluru with 5 years building
+                  ASP.NET Core microservices. At <strong>CoffeeWeb</strong> I led the
+                  monolith-to-microservices migration and now lead architecture, code quality and
+                  release process for a 10-engineer team — including the live ICE exchange
+                  market-data pipeline.
                 </p>
                 <p>
-                  Before that I built GST, TDS and payroll APIs at <strong>Relyon Softech</strong>.
-                  On the side I run <strong>SDHHE</strong>, where I design and ship the billing,
-                  inventory and reporting tools a coffee business runs on every day — from the
-                  database and API to the phone app in the delivery van.
+                  Before that, at <strong>RelyonSoft</strong> I built GST compliance modules
+                  (GSTR-1, GSTR-2, GSTR-9), a TDS calculation engine and an HRMS leave module used
+                  across client payroll operations — work where correctness matters more than
+                  cleverness. I also completed a certified cyber security program at DIAT.
                 </p>
               </div>
 
@@ -220,15 +214,19 @@ function App() {
                 </div>
                 <div>
                   <dt>Experience</dt>
-                  <dd>5+ years</dd>
+                  <dd>5 years</dd>
                 </div>
                 <div>
                   <dt>Focus</dt>
-                  <dd>Backend, real-time systems, product</dd>
+                  <dd>Backend, real-time data, compliance</dd>
+                </div>
+                <div>
+                  <dt>Education</dt>
+                  <dd>B.Tech CSE, 2020</dd>
                 </div>
                 <div>
                   <dt>Currently</dt>
-                  <dd>Senior Software Engineer, CoffeeWeb.com</dd>
+                  <dd>Senior Software Developer, CoffeeWeb</dd>
                 </div>
               </dl>
             </div>
@@ -259,8 +257,8 @@ function App() {
                 <h2>Where I&apos;ve worked.</h2>
               </div>
               <p>
-                Five years across financial compliance and real-time market data, mostly in .NET and
-                the Azure/AWS ecosystem.
+                Five years across real-time commodity trading and statutory compliance, mostly in
+                .NET on the Azure/AWS stack.
               </p>
             </div>
 
@@ -276,7 +274,8 @@ function App() {
                       <div>
                         <h3>{job.title}</h3>
                         <p className="job-company">
-                          {job.company} · {job.location}
+                          {job.company}
+                          {job.location ? ` · ${job.location}` : ""}
                         </p>
                       </div>
                       <p className="job-dates">{job.dates}</p>
@@ -288,11 +287,13 @@ function App() {
                       ))}
                     </ul>
 
-                    <ul className="tags" aria-label={`Technologies used at ${job.company}`}>
-                      {job.tags.map((tag) => (
-                        <li key={tag}>{tag}</li>
-                      ))}
-                    </ul>
+                    {job.tags.length > 0 && (
+                      <ul className="tags" aria-label={`Technologies used at ${job.company}`}>
+                        {job.tags.map((tag) => (
+                          <li key={tag}>{tag}</li>
+                        ))}
+                      </ul>
+                    )}
                   </div>
                 </li>
               ))}
@@ -300,49 +301,25 @@ function App() {
           </div>
         </section>
 
-        <section className="section" id="work">
+        <section className="section" id="education">
           <div className="container">
             <div className="section-head">
               <div>
-                <p className="kicker">Selected work</p>
-                <h2>Things I&apos;ve built and shipped.</h2>
+                <p className="kicker">Education &amp; certifications</p>
+                <h2>The foundations.</h2>
               </div>
-              <p>
-                A few projects that show how I think about data, interfaces and the people using
-                them.
-              </p>
+              <p>Computer science, plus a focused cyber security program.</p>
             </div>
 
-            <ol className="work-list">
-              {projects.map((project) => (
-                <li className="work-item" key={project.index}>
-                  <div className="work-meta">
-                    <span className="work-index">{project.index}</span>
-                    <span className="work-year">{project.year}</span>
-                  </div>
-
-                  <div className="work-body">
-                    <h3>{project.title}</h3>
-                    <p>{project.description}</p>
-                    <ul className="tags" aria-label={`Technologies used in ${project.title}`}>
-                      {project.tags.map((tag) => (
-                        <li key={tag}>{tag}</li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  <div className="work-link">
-                    {project.link ? (
-                      <a href={project.link} target="_blank" rel="noreferrer">
-                        View <span aria-hidden="true">↗</span>
-                      </a>
-                    ) : (
-                      <span className="work-private">Private</span>
-                    )}
-                  </div>
+            <ul className="edu-grid">
+              {education.map((item) => (
+                <li className="edu-card" key={item.title}>
+                  <span className="edu-year">{item.year}</span>
+                  <h3>{item.title}</h3>
+                  <p>{item.school}</p>
                 </li>
               ))}
-            </ol>
+            </ul>
           </div>
         </section>
 
@@ -355,17 +332,21 @@ function App() {
               building for?
             </h2>
             <p className="contact-copy">
-              I&apos;m always happy to talk about backend architecture, real-time systems, or a tool
-              that would save your team a few hours a week.
+              Happy to talk about backend architecture, real-time data pipelines, or
+              compliance-heavy systems.
             </p>
 
             <div className="contact-links">
-              <a className="contact-email" href="mailto:manjulaputra@gmail.com">
-                manjulaputra@gmail.com <span aria-hidden="true">→</span>
+              <a className="contact-email" href="mailto:blvphani@gmail.com">
+                blvphani@gmail.com <span aria-hidden="true">→</span>
               </a>
               <div className="contact-side">
-                <a href="https://github.com/manjulaputraphani" target="_blank" rel="noreferrer">
-                  github.com/manjulaputraphani <span aria-hidden="true">↗</span>
+                <a href="tel:+917569208757">+91 75692 08757</a>
+                <a href="https://linkedin.com/in/blvphani" target="_blank" rel="noreferrer">
+                  linkedin.com/in/blvphani <span aria-hidden="true">↗</span>
+                </a>
+                <a href="https://github.com/phanicoffeeweb47" target="_blank" rel="noreferrer">
+                  github.com/phanicoffeeweb47 <span aria-hidden="true">↗</span>
                 </a>
                 <span>Bengaluru, India</span>
               </div>
@@ -376,7 +357,7 @@ function App() {
 
       <footer className="footer">
         <div className="container footer-inner">
-          <span>© {year} Phani Kumar</span>
+          <span>© {year} B Phani Kumar</span>
           <span>Built with React · Hosted on Cloudflare Pages</span>
         </div>
       </footer>
