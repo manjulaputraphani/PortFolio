@@ -93,12 +93,12 @@ function App() {
 
       <header className="nav">
         <div className="container nav-inner">
-          <a className="brand" href="#top" aria-label="Phani Kumar — home">
+          <a className="brand" href="#top" aria-label="B Phani Kumar — home">
             <span className="brand-mark" aria-hidden="true">
               PK
             </span>
             <span className="brand-text">
-              Phani Kumar
+              B Phani Kumar
               <small>Backend engineer</small>
             </span>
           </a>
@@ -126,7 +126,7 @@ function App() {
               </p>
 
               <h1>
-                Phani
+                B Phani
                 <br />
                 Kumar
               </h1>
@@ -159,9 +159,9 @@ function App() {
 
             <div className="hero-photo">
               <div className="photo-frame">
-                <img src={me} alt="Portrait of Phani Kumar" />
+                <img src={me} alt="Portrait of B Phani Kumar" />
                 <div className="photo-badge">
-                  <span>Phani Kumar</span>
+                  <span>B Phani Kumar</span>
                   <small>Bengaluru · India</small>
                 </div>
               </div>
