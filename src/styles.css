@@ -701,9 +701,99 @@ p {
   }
 }
 
+/* Experience */
+
+.timeline {
+  border-top: 1px solid var(--line);
+}
+
+.job {
+  display: grid;
+  grid-template-columns: 54px 1fr;
+  gap: 22px;
+  padding: 30px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.job-logo {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 13px;
+  background: var(--ink);
+  color: var(--bg);
+  font-family: var(--font-display);
+  font-size: 17px;
+  letter-spacing: 0.02em;
+}
+
+.job-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.job h3 {
+  font-size: clamp(19px, 2vw, 22px);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.job-company {
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 13.5px;
+}
+
+.job-dates {
+  color: var(--muted);
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.job-points {
+  display: grid;
+  gap: 9px;
+  margin-top: 16px;
+}
+
+.job-points li {
+  position: relative;
+  padding-left: 18px;
+  color: #3a332b;
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+
+.job-points li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.66em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.job .tags {
+  margin-top: 18px;
+}
+
 /* ---------- Responsive ---------- */
 
 @media (max-width: 900px) {
+  .job {
+    grid-template-columns: 48px 1fr;
+    gap: 18px;
+  }
+
   .hero-grid {
     grid-template-columns: 1fr;
     gap: 44px;
@@ -748,6 +838,26 @@ p {
 
   .brand-text {
     display: none;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+
+  .nav-links {
+    gap: 18px;
+    font-size: 13px;
+  }
+
+  .job {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .job-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
   }
 
   .hero h1 {
