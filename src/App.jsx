@@ -110,8 +110,8 @@ function App() {
             <a href="#contact">Contact</a>
           </nav>
 
-          <a className="nav-cta" href="https://github.com/phanicoffeeweb47" target="_blank" rel="noreferrer">
-            GitHub <span aria-hidden="true">↗</span>
+          <a className="nav-cta" href="https://linkedin.com/in/blvphani" target="_blank" rel="noreferrer">
+            LinkedIn <span aria-hidden="true">↗</span>
           </a>
         </div>
       </header>
@@ -344,9 +344,6 @@ function App() {
                 <a href="tel:+917569208757">+91 75692 08757</a>
                 <a href="https://linkedin.com/in/blvphani" target="_blank" rel="noreferrer">
                   linkedin.com/in/blvphani <span aria-hidden="true">↗</span>
-                </a>
-                <a href="https://github.com/phanicoffeeweb47" target="_blank" rel="noreferrer">
-                  github.com/phanicoffeeweb47 <span aria-hidden="true">↗</span>
                 </a>
                 <span>Bengaluru, India</span>
               </div>
